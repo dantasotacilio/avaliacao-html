@@ -1,25 +1,26 @@
 body {
-    background-color: #0a0314; /* Cor da pagina*/
+    background-color: #703eb4; /* Cor da pagina*/
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     margin: 0;
 }
 
-main h1 {
-    background-color: #4cf0b9;
-    text-align: center;
-    font-size: 16px
-}
-
-main h2 {
+head {
     background-color: #4cf0b9;
     text-align: center;
     font-size: 16px;
+    color: blue;
+}
+
+main h2 {
+    background-color: #703eb4;
+    text-align: center;
+    font-size: 22px;
     
 }   
 
 form {
     text-decoration: none;
-    color: #790b0b;
+    color: #703eb4;
     background-color: white;
     padding: 20px 120px;
     border-radius: 60px ;
@@ -27,9 +28,9 @@ form {
 
 }
 button {
-    background-color: #4cf0b9;
+    background-color: #703eb4;
     padding: 10px;
-    color: #4b21e2;
+    color: #ecebf0;
     text-align: center;
     font-size: 16px
 }
